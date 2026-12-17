@@ -1,7 +1,8 @@
 ---
 layout: page
 title: Feedback
-include_in_header: false
 ---
 
 Sorry, I am afraid of criticism /s
+
+[{{ site.email }}](mailto:{{ site.email }}?subject=Nafilah%20feedback)
